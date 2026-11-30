@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité — FFS bénévolat</title>
+  <meta name="description" content="Politique de confidentialité de l'application Android FFS bénévolat (fr.ffspeleo.benevolat) : 100 % locale, hors-ligne et sans collecte de données.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand-row">
+        <div class="brand-title">
+          <strong>FFS bénévolat</strong>
+          <span>Politique de confidentialité</span>
+        </div>
+        <nav class="site-nav" aria-label="Navigation principale">
+          <a href="index.html">Accueil</a>
+          <a href="privacy-policy.html" aria-current="page">Confidentialité</a>
+          <a href="support.html">Aide &amp; Support</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <h1>Politique de confidentialité</h1>
+      <p class="meta">
+        Application : <strong>FFS bénévolat</strong> (<code>fr.ffspeleo.benevolat</code>) ·
+        Dernière mise à jour : <strong>30 novembre 2026</strong>
+      </p>
+
+      <div class="highlight-box">
+        <strong>En résumé :</strong> l'application <strong>FFS bénévolat</strong> fonctionne
+        <strong>100 % hors-ligne</strong>. Elle ne demande pas la permission Internet, ne collecte
+        aucune donnée personnelle, ne contient ni publicité ni outil d'analyse, et ne transmet
+        aucune information à un serveur tiers.
+      </div>
+
+      <h2>1. Données saisies et stockage local</h2>
+      <p>
+        Toutes les données que vous enregistrez dans l'application sont stockées exclusivement
+        dans l'espace privé de votre appareil Android (base locale SQLite/Room et préférences
+        DataStore) :
+      </p>
+      <ul>
+        <li>votre profil bénévole facultatif (prénom, nom, fonction principale et autres mandats) ;</li>
+        <li>vos actions de bénévolat (intitulé, date, durée en jours et/ou heures, catégorie, notes ou lieu) ;</li>
+        <li>vos catégories personnalisées et vos préférences locales de sauvegarde.</li>
+      </ul>
+
+      <h2>2. Absence de collecte et de partage de données</h2>
+      <p>
+        L'application ne déclare pas la permission <code>android.permission.INTERNET</code>.
+        Aucune donnée n'est collectée, vendue, louée ou transmise à l'éditeur de l'application ou
+        à des tiers. L'application n'intègre aucun SDK publicitaire, d'analytics ou de suivi.
+      </p>
+
+      <h2>3. Exports Excel et sauvegardes à l'initiative de l'utilisateur</h2>
+      <p>
+        L'application propose des fonctions d'export et de sauvegarde qui ne s'exécutent
+        <strong>qu'à votre demande explicite</strong> via les mécanismes natifs d'Android :
+      </p>
+      <ul>
+        <li>
+          <strong>Export Excel (<code>.xlsx</code>)</strong> : le fichier est généré localement
+          dans le cache privé de l'application puis partagé via le menu système Android
+          (<code>Intent.ACTION_SEND</code> / <code>FileProvider</code>) vers l'application de votre
+          choix (messagerie, stockage, etc.).
+        </li>
+        <li>
+          <strong>Sauvegarde et restauration JSON (Google Drive / fichiers)</strong> :
+          l'accès à un fichier de sauvegarde repose uniquement sur le sélecteur système Android
+          (<em>Storage Access Framework</em>) ou le partage vers l'application Google Drive installée
+          sur votre appareil. Si vous activez la sauvegarde automatique vers un fichier lié, seule
+          la mise à jour locale de ce fichier sélectionné par vos soins est effectuée.
+        </li>
+      </ul>
+
+      <h2>4. Sauvegarde système Android</h2>
+      <p>
+        Si la sauvegarde Android (<em>Android Auto Backup</em>) est activée dans les paramètres de
+        votre téléphone, le système Android peut sauvegarder de manière chiffrée votre base locale
+        et vos préférences sur votre compte Google personnel afin de faciliter le transfert vers un
+        nouvel appareil.
+      </p>
+
+      <h2>5. Conservation et suppression des données</h2>
+      <p>
+        Vous gardez un contrôle total sur vos données :
+      </p>
+      <ul>
+        <li>vous pouvez modifier ou supprimer chaque action directement depuis l'application ;</li>
+        <li>vous pouvez effacer intégralement toutes les données locales à tout moment depuis les paramètres Android (<em>Applications → FFS bénévolat → Stockage → Effacer les données</em>) ou en désinstallant l'application ;</li>
+        <li>si vous avez créé des fichiers de sauvegarde JSON ou des bilans Excel sur votre téléphone ou sur Google Drive, vous pouvez les supprimer directement depuis votre gestionnaire de fichiers ou Google Drive.</li>
+      </ul>
+
+      <h2>6. Public concerné</h2>
+      <p>
+        Cette application est destinée aux bénévoles associatifs et ne cible pas spécifiquement
+        les enfants.
+      </p>
+
+      <h2>7. Modifications de cette politique</h2>
+      <p>
+        En cas d'évolution de l'application affectant la gestion des données, cette page sera mise
+        à jour avec une nouvelle date de révision.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        Pour toute question relative à cette politique de confidentialité ou à l'application, vous
+        pouvez ouvrir un ticket sur le dépôt du projet :
+        <a href="https://github.com/Ergregore/Benevosuite/issues" rel="noopener noreferrer">
+          github.com/Ergregore/Benevosuite/issues
+        </a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>FFS bénévolat (<code>fr.ffspeleo.benevolat</code>)</span>
+      <span>
+        <a href="index.html">Accueil</a> ·
+        <a href="support.html">Aide &amp; Support</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
