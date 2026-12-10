@@ -1,4 +1,4 @@
-const CACHE_NAME = "ffs-benevolat-web-v1";
+const CACHE_NAME = "ffs-benevolat-web-v2";
 const APP_SHELL = [
   "./",
   "./index.html",

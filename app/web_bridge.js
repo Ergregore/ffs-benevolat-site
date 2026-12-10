@@ -100,9 +100,42 @@
     }
   }
 
+  // Demande le stockage persistant dès le démarrage (protège IndexedDB sur Firefox & Chrome)
+  if (navigator.storage && typeof navigator.storage.persist === "function") {
+    navigator.storage.persist().catch(() => {});
+  }
+
+  function detectSafari() {
+    try {
+      const ua = navigator.userAgent || "";
+      return /Safari/i.test(ua) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/i.test(ua);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function detectStandalonePwa() {
+    try {
+      return (
+        (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+        Boolean(navigator.standalone)
+      );
+    } catch (_) {
+      return false;
+    }
+  }
+
   window.benevosuiteWeb = {
     supportsFileSystemAccess() {
       return typeof window.showSaveFilePicker === "function";
+    },
+
+    isSafari() {
+      return detectSafari();
+    },
+
+    isStandalonePwa() {
+      return detectStandalonePwa();
     },
 
     loadLocalMirrorSync() {
